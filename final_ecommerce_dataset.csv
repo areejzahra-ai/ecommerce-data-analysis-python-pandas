@@ -1,0 +1,245 @@
+order_id,order_date,customer_id,age,gender,city,product_category,product,quantity,unit_price,discount_pct,payment_method,order_status,delivery_days,rating,total_sales,sales_category,monthly_order,yearly_order
+ORD1001,2025-02-01,CUST142,27.0,Female,Rawalpindi,Electronics,Usb Cable,4,736.67,0.991,Wallet,Cancelled,7.0,4.0,2920.1598799999997,lowest sales,2.0,2025.0
+ORD1002,2025-05-16,CUST111,62.0,Other,Rawalpindi,Beauty,Perfume,1,5792.04,0.9915,Card,Returned,5.0,3.0,5742.80766,lowest sales,5.0,2025.0
+ORD1003,2025-11-10,CUST150,31.0,Male,Lahore,Fashion,T-Shirt,1,1393.7,0.9915,Wallet,Cancelled,4.0,1.0,1381.85355,lowest sales,11.0,2025.0
+ORD1004,2025-03-13,CUST122,40.0,Male,Lahore,Beauty,Moisturizer,5,2324.42,0.992,Bank Transfer,Delivered,7.0,4.0,11529.1232,Medium sales,3.0,2025.0
+ORD1005,2025-11-27,CUST123,21.0,Male,Faisalabad,Beauty,Perfume,2,5553.63,0.9925,Cash On Delivery,Delivered,2.0,4.0,11023.95555,Medium sales,11.0,2025.0
+ORD1006,2025-06-09,CUST110,57.0,Female,Faisalabad,Fashion,Sneakers,2,7711.48,0.9925,Cash On Delivery,Delivered,7.0,5.0,15307.2878,Medium sales,6.0,2025.0
+ORD1007,2025-03-29,CUST141,48.0,Female,Faisalabad,Fashion,Jeans,5,3686.08,0.991,Cash On Delivery,Returned,1.0,4.0,18264.526400000002,Medium sales,3.0,2025.0
+ORD1008,2025-10-12,CUST134,42.75416666666667,Male,Rawalpindi,Beauty,Hair Dryer,4,5088.71,0.9905,Cash On Delivery,Delivered,3.0,1.0,20161.46902,Highest sales,10.0,2025.0
+ORD1009,2025-01-29,CUST146,45.0,Male,Rawalpindi,Fashion,Handbag,4,5493.6,0.991,Bank Transfer,Delivered,6.0,4.0,21776.630400000002,Highest sales,1.0,2025.0
+ORD1010,2025-03-20,CUST117,37.0,Other,Multan,Fashion,Handbag,1,5268.82,0.9925,Cash On Delivery,Delivered,8.0,1.0,5229.30385,lowest sales,3.0,2025.0
+ORD1011,2025-02-16,CUST134,42.0,Other,Multan,Beauty,Moisturizer,5,2243.71,0.9905,Bank Transfer,Delivered,4.0,3.0,11111.973775,Medium sales,2.0,2025.0
+ORD1012,2025-02-02,CUST147,52.0,Other,Islamabad,Beauty,Moisturizer,1,1800.74,0.99,Bank Transfer,Delivered,9.0,3.0,1782.7326,lowest sales,2.0,2025.0
+ORD1013,2025-03-02,CUST123,29.0,Female,,Beauty,Face Wash,3,947.37,0.992,Bank Transfer,Cancelled,4.0,5.0,2819.37312,lowest sales,3.0,2025.0
+ORD1014,2025-11-28,CUST130,51.0,Male,Karachi,Electronics,Headphones,1,5253.42,0.991,Wallet,Returned,3.0,4.0,5206.13922,lowest sales,11.0,2025.0
+ORD1015,2025-01-29,CUST106,39.0,Other,Lahore,Fashion,Handbag,4,4981.15,0.991,Card,Cancelled,2.0,4.0,19745.278599999998,Medium sales,1.0,2025.0
+ORD1016,2025-11-09,CUST102,54.0,Male,Faisalabad,Fashion,Jeans,3,3542.51,0.991,Bank Transfer,Delivered,3.0,4.0,10531.882230000001,Medium sales,11.0,2025.0
+ORD1017,2025-10-04,CUST125,55.0,Female,Karachi,Electronics,Smart Watch,1,7461.87,0.9915,Card,Delivered,3.0,4.0,7398.4441050000005,lowest sales,10.0,2025.0
+ORD1018,2025-03-04,CUST118,62.0,Other,Rawalpindi,Electronics,Smart Watch,1,8873.34,0.992,Card,Delivered,6.0,3.0,8802.35328,lowest sales,3.0,2025.0
+ORD1019,2025-06-20,CUST147,21.0,Female,Lahore,Fashion,T-Shirt,1,1614.66,0.9925,Card,Cancelled,5.0,3.0,1602.55005,lowest sales,6.0,2025.0
+ORD1020,2025-04-08,CUST158,33.0,Male,Rawalpindi,Beauty,Face Wash,3,955.94,0.992,Wallet,Delivered,3.0,2.95,2844.87744,lowest sales,4.0,2025.0
+ORD1021,2025-04-21,CUST134,33.0,Female,Rawalpindi,Fashion,Jeans,1,3495.5,0.9925,Bank Transfer,Delivered,3.0,2.0,3469.28375,lowest sales,4.0,2025.0
+ORD1022,2025-02-09,CUST137,61.0,Other,Karachi,Home,Lamp,4,3531.69,0.9905,Cash On Delivery,Delivered,2.0,3.0,13992.55578,Medium sales,2.0,2025.0
+ORD1023,2025-12-18,CUST120,27.0,Other,Rawalpindi,Home,Mug Set,2,1563.41,0.992,Card,Cancelled,5.0,5.0,3101.80544,lowest sales,12.0,2025.0
+ORD1024,2025-01-17,CUST118,38.0,Other,Multan,Fashion,Jeans,5,3526.85,0.9915,Cash On Delivery,Returned,1.0,4.0,17484.358875,Medium sales,1.0,2025.0
+ORD1025,2025-06-21,CUST119,19.0,Other,Islamabad,Beauty,Hair Dryer,2,4799.75,0.9925,Bank Transfer,Delivered,4.0,5.0,9527.50375,lowest sales,6.0,2025.0
+ORD1026,2025-12-08,CUST157,29.0,Female,Lahore,Electronics,Smart Watch,4,7961.2,0.99,Cash On Delivery,Returned,9.0,1.0,31526.352,Highest sales,12.0,2025.0
+ORD1027,2025-01-17,CUST112,31.0,Female,Multan,Home,Bed Sheet,2,4782.14,0.9915,Wallet,Delivered,9.0,3.0,9482.98362,lowest sales,1.0,2025.0
+ORD1028,2025-03-25,CUST117,24.0,Female,Faisalabad,Home,Mug Set,1,1196.44,0.9905,Wallet,Delivered,3.0,3.0,1185.07382,lowest sales,3.0,2025.0
+ORD1029,2025-11-12,CUST149,19.0,Other,Lahore,Beauty,Perfume,4,5312.37,0.9915,Bank Transfer,Returned,2.0,3.0,21068.85942,Highest sales,11.0,2025.0
+ORD1030,2025-04-20,CUST108,42.75416666666667,Male,Rawalpindi,Electronics,Smart Watch,5,8340.21,0.9925,Card,Returned,5.0,2.0,41388.292125,Highest sales,4.0,2025.0
+ORD1031,2025-02-24,CUST139,58.0,Female,Faisalabad,Beauty,Hair Dryer,3,4856.11,0.99,Cash On Delivery,Cancelled,4.0,1.0,14422.646699999998,Medium sales,2.0,2025.0
+ORD1032,2025-10-21,CUST126,40.0,Male,Faisalabad,Beauty,Face Wash,3,1100.0,0.992,Wallet,Delivered,4.780082987551867,1.0,3273.6,lowest sales,10.0,2025.0
+ORD1033,2025-05-02,CUST132,54.0,Male,Multan,Fashion,Jeans,2,3614.41,0.992,Wallet,Cancelled,6.0,2.0,7170.989439999999,lowest sales,5.0,2025.0
+ORD1034,2025-08-26,CUST158,59.0,Female,Islamabad,Fashion,T-Shirt,2,1584.87,0.99,Bank Transfer,Delivered,3.0,2.0,3138.0425999999998,lowest sales,8.0,2025.0
+ORD1035,2025-11-18,CUST104,40.0,Male,Islamabad,Beauty,Perfume,2,5131.5,0.992,Cash On Delivery,Delivered,8.0,2.0,10180.896,Medium sales,11.0,2025.0
+ORD1036,2025-03-02,CUST110,31.0,Male,Lahore,Fashion,Jeans,1,4500.29,0.9915,Card,Delivered,5.0,1.0,4462.037535,lowest sales,3.0,2025.0
+ORD1037,2025-06-06,CUST136,42.0,Other,Faisalabad,Home,Bed Sheet,1,3643.99,0.9905,Card,Returned,3.0,5.0,3609.372095,lowest sales,6.0,2025.0
+ORD1038,2025-01-16,CUST130,26.0,Other,Karachi,Home,Lamp,5,3618.79,0.9915,Cash On Delivery,Delivered,6.0,3.0,17940.151425,Medium sales,1.0,2025.0
+ORD1039,2025-12-04,CUST132,60.0,Female,Lahore,Beauty,Moisturizer,2,2043.91,0.99,Wallet,Delivered,1.0,3.0,4046.9418,lowest sales,12.0,2025.0
+ORD1040,2025-11-26,CUST115,65.0,Female,Faisalabad,Beauty,Perfume,1,6544.6,0.992,Bank Transfer,Cancelled,6.0,4.0,6492.2432,lowest sales,11.0,2025.0
+ORD1041,2025-04-28,CUST131,64.0,Other,Multan,Home,Storage Box,4,1129.59,0.99,Card,Cancelled,4.0,4.0,4473.176399999999,lowest sales,4.0,2025.0
+ORD1042,2025-06-24,CUST110,38.0,Male,Karachi,Home,Bed Sheet,2,3763.72,0.991,Card,Delivered,5.0,2.0,7459.693039999999,lowest sales,6.0,2025.0
+ORD1043,2025-03-27,CUST118,56.0,Other,Faisalabad,Home,Mug Set,3,1506.81,0.991,Wallet,Returned,5.0,4.0,4479.74613,lowest sales,3.0,2025.0
+ORD1044,2025-08-27,CUST113,56.0,Male,Rawalpindi,Fashion,Sneakers,3,8136.18,0.991,Wallet,Cancelled,1.0,2.0,24188.86314,Highest sales,8.0,2025.0
+ORD1045,2025-07-03,CUST152,62.0,Female,Multan,Electronics,Smart Watch,1,9173.91,0.9905,Cod,Cancelled,1.0,4.0,9086.757855,lowest sales,7.0,2025.0
+ORD1046,2025-02-20,CUST158,64.0,Female,Faisalabad,Home,Lamp,1,3708.35,0.992,Card,Delivered,5.0,4.0,3678.6832,lowest sales,2.0,2025.0
+ORD1047,2025-09-21,CUST136,20.0,Female,Rawalpindi,Beauty,Hair Dryer,5,4388.0,0.9925,Bank Transfer,Delivered,2.0,1.0,21775.45,Highest sales,9.0,2025.0
+ORD1048,2025-07-10,CUST144,54.0,Other,Faisalabad,Home,Bed Sheet,3,4215.86,0.992,Bank Transfer,Delivered,3.0,3.0,12546.399359999998,Medium sales,7.0,2025.0
+ORD1049,2025-09-21,CUST106,41.0,Male,Faisalabad,Electronics,Usb Cable,5,577.62,0.99,Card,Returned,7.0,2.0,2859.219,lowest sales,9.0,2025.0
+ORD1050,2025-10-06,CUST139,30.0,Other,Islamabad,Home,Lamp,2,3668.68,0.992,Bank Transfer,Delivered,3.0,1.0,7278.66112,lowest sales,10.0,2025.0
+ORD1051,2025-09-27,CUST123,24.0,Other,Karachi,Beauty,Face Wash,1,944.78,0.9925,Bank Transfer,Returned,9.0,2.0,937.69415,lowest sales,9.0,2025.0
+ORD1052,2025-12-27,CUST101,52.0,Other,Multan,Beauty,Perfume,3,5650.35,0.9915,Card,Delivered,3.0,5.0,16806.966075000004,Medium sales,12.0,2025.0
+ORD1053,2025-01-12,CUST142,44.0,Female,Lahore,Beauty,Perfume,1,6055.93,0.99,Card,Cancelled,8.0,3.0,5995.3707,lowest sales,1.0,2025.0
+ORD1054,2025-04-21,CUST131,62.0,Other,Faisalabad,Fashion,Jeans,3,3884.26,0.99,Bank Transfer,Delivered,4.0,5.0,11536.2522,Medium sales,4.0,2025.0
+ORD1055,2025-01-16,CUST107,49.0,Other,Lahore,Electronics,Usb Cable,4,732.01,0.9905,Bank Transfer,Delivered,6.0,4.0,2900.22362,lowest sales,1.0,2025.0
+ORD1056,2025-03-29,CUST128,24.0,Other,Faisalabad,Electronics,Smart Watch,5,7306.34,0.9905,Wallet,Delivered,1.0,5.0,36184.64885,Highest sales,3.0,2025.0
+ORD1057,2025-02-27,CUST104,57.0,Male,Multan,Fashion,Handbag,5,4514.5,0.99,Wallet,Returned,3.0,2.0,22346.775,Highest sales,2.0,2025.0
+ORD1058,2025-12-05,CUST108,55.0,Other,,Beauty,Face Wash,1,1058.6,0.9925,Wallet,Returned,5.0,1.0,1050.6605,lowest sales,12.0,2025.0
+ORD1059,2025-07-17,CUST145,44.0,Male,Lahore,Fashion,T-Shirt,1,1626.39,0.99,Wallet,Delivered,2.0,5.0,1610.1261000000002,lowest sales,7.0,2025.0
+ORD1060,2025-09-17,CUST132,65.0,Other,Rawalpindi,Home,Bed Sheet,1,3945.27,0.99,Bank Transfer,Delivered,1.0,4.0,3905.8173,lowest sales,9.0,2025.0
+ORD1061,2025-05-31,CUST111,35.0,Female,Faisalabad,Electronics,Wireless Mouse,2,1951.49,0.9925,Cash On Delivery,Delivered,9.0,3.0,3873.7076500000003,lowest sales,5.0,2025.0
+ORD1062,2025-07-28,CUST127,24.0,Female,Multan,Fashion,Handbag,4,5618.08,0.9925,Bank Transfer,Delivered,4.0,3.0,22303.7776,Highest sales,7.0,2025.0
+ORD1063,2025-02-27,CUST109,40.0,Male,Faisalabad,Home,Lamp,2,3713.27,0.9915,Card,Returned,5.0,1.0,7363.41441,lowest sales,2.0,2025.0
+ORD1064,2025-04-22,CUST137,38.0,Other,Rawalpindi,Electronics,Usb Cable,1,612.15,0.99,Card,Cancelled,9.0,2.95,606.0285,lowest sales,4.0,2025.0
+ORD1065,2025-08-08,CUST120,62.0,Female,Karachi,Electronics,Headphones,5,4698.63,0.9905,Card,Delivered,5.0,1.0,23269.965075000004,Highest sales,8.0,2025.0
+ORD1066,2025-09-14,CUST133,49.0,Male,Rawalpindi,Electronics,Wireless Mouse,3,1866.07,0.9915,Bank Transfer,Delivered,3.0,4.0,5550.625215,lowest sales,9.0,2025.0
+ORD1067,2025-07-12,CUST122,64.0,Male,Faisalabad,Fashion,Handbag,1,5599.9,0.991,Bank Transfer,Delivered,8.0,1.0,5549.5009,lowest sales,7.0,2025.0
+ORD1068,2025-10-19,CUST115,33.0,Male,Multan,Beauty,Hair Dryer,3,4801.95,0.9905,Card,Delivered,1.0,1.0,14268.994424999999,Medium sales,10.0,2025.0
+ORD1069,2025-01-29,CUST117,45.0,Male,Islamabad,Electronics,Wireless Mouse,5,1563.01,0.9925,Cash On Delivery,Cancelled,3.0,1.0,7756.437125,lowest sales,1.0,2025.0
+ORD1070,2025-11-09,CUST125,35.0,Other,Lahore,Home,Storage Box,1,1235.26,0.992,Cash On Delivery,Cancelled,7.0,1.0,1225.37792,lowest sales,11.0,2025.0
+ORD1071,2025-06-14,CUST147,38.0,Female,Faisalabad,Home,Mug Set,3,1649.9,0.9925,Bank Transfer,Delivered,7.0,4.0,4912.577250000001,lowest sales,6.0,2025.0
+ORD1072,2025-03-18,CUST146,43.0,Male,Lahore,Fashion,Jeans,4,3328.81,0.992,Bank Transfer,Delivered,4.0,5.0,13208.71808,Medium sales,3.0,2025.0
+ORD1073,2025-10-20,CUST160,49.0,Female,Rawalpindi,Beauty,Hair Dryer,5,5296.4,0.9915,Card,Returned,4.0,2.0,26256.903000000002,Highest sales,10.0,2025.0
+ORD1074,2025-06-21,CUST156,25.0,Female,Karachi,Electronics,Usb Cable,4,645.55,0.991,Cash On Delivery,Returned,9.0,1.0,2558.9602,lowest sales,6.0,2025.0
+ORD1075,2025-12-30,CUST136,52.0,Male,Lahore,Home,Bed Sheet,1,4249.41,0.9905,Cash On Delivery,Delivered,3.0,5.0,4209.040605,lowest sales,12.0,2025.0
+ORD1076,2025-09-02,CUST148,54.0,Male,Lahore,Beauty,Hair Dryer,4,5001.83,0.991,Bank Transfer,Delivered,7.0,3.0,19827.254119999998,Medium sales,9.0,2025.0
+ORD1077,2025-07-13,CUST147,51.0,Other,Islamabad,Beauty,Moisturizer,5,2119.42,0.9925,Bank Transfer,Delivered,9.0,2.0,10517.62175,Medium sales,7.0,2025.0
+ORD1078,2025-07-02,CUST151,43.0,Male,Lahore,Home,Bed Sheet,5,4042.06,0.9915,Cash On Delivery,Delivered,9.0,5.0,20038.512450000002,Highest sales,7.0,2025.0
+ORD1079,2025-04-26,CUST112,30.0,Female,Rawalpindi,Home,Lamp,2,3077.83,0.9905,Wallet,Cancelled,5.0,3.0,6097.18123,lowest sales,4.0,2025.0
+ORD1080,2025-04-12,CUST111,51.0,Male,Rawalpindi,Fashion,T-Shirt,3,1363.86,0.991,Bank Transfer,Returned,8.0,4.0,4054.75578,lowest sales,4.0,2025.0
+ORD1081,2025-07-08,CUST144,31.0,Other,Rawalpindi,Beauty,Moisturizer,5,2411.01,0.992,Wallet,Delivered,8.0,1.0,11958.609600000002,Medium sales,7.0,2025.0
+ORD1082,2025-07-21,CUST158,49.0,Male,Multan,Electronics,Smart Watch,4,8459.45,0.9915,Cash On Delivery,Returned,2.0,2.0,33550.178700000004,Highest sales,7.0,2025.0
+ORD1083,2025-01-02,CUST108,32.0,Female,Rawalpindi,Beauty,Perfume,5,5593.19,0.992,Wallet,Returned,5.0,5.0,27742.222399999995,Highest sales,1.0,2025.0
+ORD1084,2025-05-31,CUST105,56.0,Male,Lahore,Beauty,Hair Dryer,3,5511.75,0.9905,Cash On Delivery,Delivered,5.0,5.0,16378.165125000001,Medium sales,5.0,2025.0
+ORD1085,2025-01-21,CUST123,63.0,Female,Islamabad,Fashion,Jeans,3,3362.58,0.992,Cash On Delivery,Returned,7.0,4.0,10007.03808,Medium sales,1.0,2025.0
+ORD1086,2025-09-27,CUST124,56.0,Male,Lahore,Home,Lamp,4,3633.92,0.992,Wallet,Delivered,1.0,4.0,14419.39456,Medium sales,9.0,2025.0
+ORD1087,2025-04-06,CUST141,43.0,Female,Faisalabad,Electronics,Usb Cable,3,662.89,0.99,Card,Cancelled,9.0,4.0,1968.7833,lowest sales,4.0,2025.0
+ORD1088,2025-05-08,CUST147,58.0,Other,Karachi,Home,Mug Set,2,1583.98,0.9915,Bank Transfer,Delivered,5.0,2.0,3141.03234,lowest sales,5.0,2025.0
+ORD1089,2025-09-05,CUST106,42.75416666666667,Male,Islamabad,Electronics,Headphones,3,4103.58,0.9925,Bank Transfer,Delivered,8.0,3.0,12218.409450000001,Medium sales,9.0,2025.0
+ORD1090,2025-02-19,CUST108,45.0,Female,Multan,Beauty,Perfume,2,5710.8,0.9915,Wallet,Cancelled,7.0,3.0,11324.5164,Medium sales,2.0,2025.0
+ORD1091,2025-05-06,CUST109,22.0,Male,Lahore,Fashion,Headphones,3,4562.92,0.9925,Cash On Delivery,Delivered,2.0,3.0,13586.0943,Medium sales,5.0,2025.0
+ORD1092,2025-05-06,CUST127,38.0,Other,Multan,Electronics,Headphones,3,4767.29,0.9925,Wallet,Cancelled,5.0,3.0,14194.605975,Medium sales,5.0,2025.0
+ORD1093,2025-07-24,CUST120,60.0,Other,Karachi,Beauty,Moisturizer,2,1947.92,0.9925,Bank Transfer,Returned,7.0,2.0,3866.6212000000005,lowest sales,7.0,2025.0
+ORD1094,2025-03-30,CUST118,33.0,Female,Lahore,Home,Lamp,4,3036.15,0.9925,Card,Returned,1.0,2.0,12053.515500000001,Medium sales,3.0,2025.0
+ORD1095,2025-08-20,CUST127,59.0,Male,Multan,Electronics,Smart Watch,2,9423.63,0.992,Wallet,Delivered,7.0,2.0,18696.48192,Medium sales,8.0,2025.0
+ORD1096,2025-03-09,CUST111,44.0,Female,Lahore,Beauty,Perfume,5,6437.45,0.991,Card,Cancelled,3.0,5.0,31897.56475,Highest sales,3.0,2025.0
+ORD1097,2025-12-09,CUST158,53.0,Female,Karachi,Beauty,Perfume,5,4998.6,0.991,Cash On Delivery,Delivered,3.0,3.0,24768.063,Highest sales,12.0,2025.0
+ORD1098,2025-04-25,CUST103,20.0,Other,Lahore,Electronics,Usb Cable,3,663.2,0.992,Bank Transfer,Delivered,7.0,1.0,1973.6832000000002,lowest sales,4.0,2025.0
+ORD1099,2025-06-29,CUST124,29.0,Male,Lahore,Beauty,Perfume,3,5508.16,0.9905,Cash On Delivery,Delivered,2.0,3.0,16367.497440000001,Medium sales,6.0,2025.0
+ORD1100,2025-06-28,CUST102,33.0,Male,Islamabad,Beauty,Face Wash,1,966.81,0.9905,Bank Transfer,Cancelled,4.780082987551867,5.0,957.625305,lowest sales,6.0,2025.0
+ORD1101,2025-11-30,CUST129,59.0,Other,Islamabad,Home,Mug Set,2,1302.03,0.9905,Cash On Delivery,Cancelled,3.0,2.0,2579.32143,lowest sales,11.0,2025.0
+ORD1102,2025-09-17,CUST112,25.0,Male,Lahore,Beauty,Moisturizer,1,2104.31,0.9925,Card,Delivered,1.0,5.0,2088.5276750000003,lowest sales,9.0,2025.0
+ORD1103,2025-02-26,CUST107,51.0,Male,Islamabad,Electronics,Wireless Mouse,5,1548.58,0.9905,Cash On Delivery,Delivered,6.0,2.0,7669.34245,lowest sales,2.0,2025.0
+ORD1104,,CUST132,47.0,Male,Lahore,Home,Lamp,5,2725.01,0.9905,Wallet,Cancelled,9.0,5.0,13495.612025000002,Medium sales,,
+ORD1105,2025-12-20,CUST137,61.0,Other,Lahore,Fashion,Sneakers,2,7199.79,0.9925,Card,Cancelled,8.0,1.0,14291.58315,Medium sales,12.0,2025.0
+ORD1106,2025-03-20,CUST131,37.0,Male,Karachi,Fashion,Handbag,4,5555.68,0.9905,Wallet,Delivered,8.0,1.0,22011.604160000003,Highest sales,3.0,2025.0
+ORD1107,2025-08-29,CUST144,58.0,Other,Karachi,Home,Mug Set,2,1266.46,0.99,Bank Transfer,Returned,3.0,1.0,2507.5908,lowest sales,8.0,2025.0
+ORD1108,2025-02-22,CUST141,51.0,Female,Karachi,Beauty,Face Wash,3,847.01,0.992,Wallet,Delivered,2.0,5.0,2520.70176,lowest sales,2.0,2025.0
+ORD1109,2025-07-30,CUST136,36.0,Female,Rawalpindi,Fashion,T-Shirt,5,1884.35,0.99,Wallet,Delivered,8.0,3.0,9327.5325,lowest sales,7.0,2025.0
+ORD1110,2025-01-19,CUST127,46.0,Female,Karachi,Home,Bed Sheet,4,3948.64,0.992,Card,Cancelled,9.0,5.0,15668.20352,Medium sales,1.0,2025.0
+ORD1111,2025-11-06,CUST153,58.0,Female,Rawalpindi,Electronics,Wireless Mouse,1,1667.38,0.9915,Bank Transfer,Delivered,5.0,3.0,1653.20727,lowest sales,11.0,2025.0
+ORD1112,2025-07-26,CUST117,54.0,Other,,Fashion,Jeans,4,4249.07,0.992,Cash On Delivery,Delivered,9.0,3.0,16860.30976,Medium sales,7.0,2025.0
+ORD1113,2025-06-06,CUST125,63.0,Female,Faisalabad,Beauty,Face Wash,1,970.59,0.992,Wallet,Cancelled,4.0,1.0,962.82528,lowest sales,6.0,2025.0
+ORD1114,2025-03-07,CUST141,27.0,Other,Multan,Home,Mug Set,1,1634.24,0.9905,Wallet,Returned,3.0,2.0,1618.7147200000002,lowest sales,3.0,2025.0
+ORD1115,2025-08-24,CUST123,37.0,Male,Lahore,Fashion,Sneakers,5,8207.0,0.992,Bank Transfer,Cancelled,7.0,3.0,40706.72,Highest sales,8.0,2025.0
+ORD1116,2025-11-26,CUST142,59.0,Other,Faisalabad,Beauty,Hair Dryer,3,4157.26,0.992,Bank Transfer,Delivered,1.0,2.0,12372.00576,Medium sales,11.0,2025.0
+ORD1117,2025-12-27,CUST123,56.0,Other,Multan,Fashion,Handbag,3,6217.66,0.99,Wallet,Cancelled,4.0,4.0,18466.4502,Medium sales,12.0,2025.0
+ORD1118,2025-05-30,CUST101,46.0,Male,Multan,Fashion,Sneakers,4,7500.43,0.991,Bank Transfer,Delivered,1.0,1.0,29731.70452,Highest sales,5.0,2025.0
+ORD1119,2025-05-02,CUST110,32.0,Other,Lahore,Fashion,Sneakers,2,6431.51,0.991,Card,Delivered,9.0,4.0,12747.25282,Medium sales,5.0,2025.0
+ORD1120,2025-11-18,CUST121,31.0,Male,Karachi,Electronics,Wireless Mouse,1,1977.58,0.9915,Wallet,Delivered,5.0,3.0,1960.7705700000001,lowest sales,11.0,2025.0
+ORD1121,2025-01-04,CUST129,22.0,Other,Karachi,Electronics,Headphones,3,4500.0,0.9905,Bank Transfer,Cancelled,5.0,5.0,13371.75,Medium sales,1.0,2025.0
+ORD1122,2025-10-07,CUST119,60.0,Other,Multan,Electronics,Wireless Mouse,2,1705.1,0.9905,Cash On Delivery,Returned,6.0,5.0,3377.8031,lowest sales,10.0,2025.0
+ORD1123,2025-12-10,CUST119,28.0,Male,Islamabad,Fashion,Jeans,3,3492.34,0.99,Cash On Delivery,Returned,8.0,4.0,10372.2498,Medium sales,12.0,2025.0
+ORD1124,2025-04-03,CUST128,25.0,Female,Multan,Home,Mug Set,3,1266.37,0.99,Card,Delivered,5.0,4.0,3761.1188999999995,lowest sales,4.0,2025.0
+ORD1125,2025-02-10,CUST146,19.0,Other,Lahore,Home,Mug Set,5,1377.04,0.991,Cash On Delivery,Cancelled,9.0,3.0,6823.2332,lowest sales,2.0,2025.0
+ORD1126,2025-04-07,CUST111,58.0,Male,Karachi,Electronics,Wireless Mouse,5,1589.64,0.991,Bank Transfer,Delivered,1.0,3.0,7876.666200000001,lowest sales,4.0,2025.0
+ORD1127,2025-07-29,CUST153,53.0,Male,Rawalpindi,Electronics,Wireless Mouse,5,2035.69,0.992,Bank Transfer,Cancelled,3.0,2.0,10097.0224,Medium sales,7.0,2025.0
+ORD1128,2025-11-21,CUST101,55.0,Female,Rawalpindi,Electronics,Headphones,1,5220.93,0.99,Card,Delivered,5.0,3.0,5168.7207,lowest sales,11.0,2025.0
+ORD1129,2025-05-12,CUST108,26.0,Other,Lahore,Fashion,Handbag,5,4735.44,0.991,Card,Returned,9.0,1.0,23464.105199999998,Highest sales,5.0,2025.0
+ORD1130,2025-04-03,CUST153,19.0,Male,Lahore,Electronics,Headphones,3,4133.46,0.99,Cash On Delivery,Returned,1.0,2.0,12276.3762,Medium sales,4.0,2025.0
+ORD1131,2025-07-12,CUST132,49.0,Female,Multan,Beauty,Perfume,1,5696.46,0.991,Wallet,Delivered,8.0,5.0,5645.19186,lowest sales,7.0,2025.0
+ORD1132,2025-12-03,CUST141,34.0,Male,Lahore,Home,Mug Set,3,1260.63,0.992,Wallet,Delivered,1.0,4.0,3751.6348800000005,lowest sales,12.0,2025.0
+ORD1133,2025-10-29,CUST113,28.0,Other,Rawalpindi,Home,Lamp,1,3558.08,0.992,Card,Delivered,6.0,4.0,3529.61536,lowest sales,10.0,2025.0
+ORD1134,2025-01-23,CUST124,39.0,Other,Lahore,Electronics,Smart Watch,5,8012.91,0.9925,Card,Delivered,8.0,4.0,39764.06587500001,Highest sales,1.0,2025.0
+ORD1135,2025-06-01,CUST144,52.0,Male,Karachi,Fashion,Sneakers,1,6878.32,0.9925,Bank Transfer,Cancelled,6.0,1.0,6826.7326,lowest sales,6.0,2025.0
+ORD1136,2025-03-06,CUST106,50.0,Other,Multan,Fashion,Handbag,5,5104.41,0.9915,Bank Transfer,Delivered,9.0,3.0,25305.112575,Highest sales,3.0,2025.0
+ORD1137,2025-06-15,CUST132,54.0,Male,Karachi,Fashion,Jeans,4,4591.46,0.992,Card,Delivered,9.0,4.0,18218.91328,Medium sales,6.0,2025.0
+ORD1138,2025-07-25,CUST109,52.0,Male,Rawalpindi,Fashion,Handbag,4,5210.09,0.9925,Bank Transfer,Returned,3.0,3.0,20684.0573,Highest sales,7.0,2025.0
+ORD1139,2025-06-19,CUST127,30.0,Female,Faisalabad,Electronics,Smart Watch,3,8369.88,0.991,Cash On Delivery,Delivered,7.0,1.0,24883.65324,Highest sales,6.0,2025.0
+ORD1140,2025-04-30,CUST149,27.0,Female,Faisalabad,Home,Lamp,4,2740.87,0.9925,Wallet,Returned,7.0,2.0,10881.2539,Medium sales,4.0,2025.0
+ORD1141,2025-10-07,CUST109,31.0,Female,Karachi,Beauty,Perfume,1,5456.64,0.99,Bank Transfer,Returned,9.0,4.0,5402.073600000001,lowest sales,10.0,2025.0
+ORD1142,2025-12-14,CUST135,47.0,Other,Karachi,Electronics,Usb Cable,3,702.95,0.992,Card,Cancelled,1.0,2.0,2091.9792,lowest sales,12.0,2025.0
+ORD1143,2025-07-18,CUST102,43.0,Male,Faisalabad,Home,Storage Box,3,1183.81,0.991,Wallet,Returned,6.0,2.95,3519.46713,lowest sales,7.0,2025.0
+ORD1144,2025-04-28,CUST152,44.0,Other,Islamabad,Fashion,T-Shirt,5,1810.9,0.9905,Card,Cancelled,8.0,2.0,8968.482250000001,lowest sales,4.0,2025.0
+ORD1145,2025-04-26,CUST151,62.0,Other,Lahore,Beauty,Face Wash,3,1097.13,0.9925,Bank Transfer,Returned,7.0,2.0,3266.7045750000007,lowest sales,4.0,2025.0
+ORD1146,2025-03-29,CUST137,48.0,Male,Karachi,Beauty,Face Wash,3,950.6,0.992,Card,Delivered,5.0,3.0,2828.9856,lowest sales,3.0,2025.0
+ORD1147,2025-04-17,CUST152,45.0,Female,Islamabad,Fashion,Sneakers,2,8058.95,0.9905,Cash On Delivery,Delivered,4.0,3.0,15964.77995,Medium sales,4.0,2025.0
+ORD1148,,CUST137,23.0,Female,Islamabad,Beauty,Face Wash,5,850.87,0.992,Card,Returned,3.0,1.0,4220.3152,lowest sales,,
+ORD1149,2025-11-17,CUST156,31.0,Other,Rawalpindi,Beauty,Face Wash,1,1001.77,0.991,Cash On Delivery,Returned,2.0,3.0,992.75407,lowest sales,11.0,2025.0
+ORD1150,2025-08-31,CUST128,23.0,Other,Faisalabad,Beauty,Face Wash,2,1084.9,0.9905,Bank Transfer,Delivered,2.0,3.0,2149.1869,lowest sales,8.0,2025.0
+ORD1151,2025-10-18,CUST140,18.0,Other,Lahore,Home,Lamp,2,3444.59,0.9915,Wallet,Delivered,5.0,1.0,6830.621970000001,lowest sales,10.0,2025.0
+ORD1152,2025-04-27,CUST118,40.0,Female,Islamabad,Electronics,Smart Watch,4,9964.54,0.9905,Cash On Delivery,Delivered,4.0,4.0,39479.50748000001,Highest sales,4.0,2025.0
+ORD1153,2025-11-27,CUST150,62.0,Male,Islamabad,Beauty,Moisturizer,2,2361.66,0.992,Card,Delivered,7.0,4.0,4685.533439999999,lowest sales,11.0,2025.0
+ORD1154,2025-02-22,CUST135,60.0,Other,Lahore,Beauty,Face Wash,3,1087.47,0.9905,Card,Delivered,3.0,3.0,3231.417105,lowest sales,2.0,2025.0
+ORD1155,2025-02-01,CUST127,58.0,Other,Lahore,Fashion,T-Shirt,3,1360.27,0.99,Cash On Delivery,Delivered,6.0,4.0,4040.0018999999998,lowest sales,2.0,2025.0
+ORD1156,2025-11-11,CUST117,57.0,Male,Rawalpindi,Beauty,Moisturizer,1,1886.78,0.99,Card,Returned,1.0,1.0,1867.9122,lowest sales,11.0,2025.0
+ORD1157,2025-04-30,CUST146,27.0,Male,Rawalpindi,Fashion,Sneakers,3,6731.71,0.992,Wallet,Cancelled,5.0,2.0,20033.56896,Highest sales,4.0,2025.0
+ORD1158,2025-10-02,CUST158,23.0,Other,Lahore,Fashion,Sneakers,2,6615.11,0.9915,Card,Delivered,2.0,1.0,13117.76313,Medium sales,10.0,2025.0
+ORD1159,2025-11-08,CUST109,65.0,Male,Karachi,Electronics,Usb Cable,1,764.94,0.991,Card,Returned,4.0,1.0,758.0555400000001,lowest sales,11.0,2025.0
+ORD1160,2025-03-12,CUST138,28.0,Male,Rawalpindi,Beauty,Hair Dryer,5,5348.8,0.991,Wallet,Delivered,3.0,4.0,26503.304,Highest sales,3.0,2025.0
+ORD1161,2025-05-16,CUST143,40.0,Female,Rawalpindi,Electronics,Smart Watch,4,9549.07,0.9915,Cash On Delivery,Returned,6.0,2.0,37871.61162,Highest sales,5.0,2025.0
+ORD1162,2025-10-04,CUST107,57.0,Male,Rawalpindi,Fashion,Handbag,2,5237.23,0.9905,Cash On Delivery,Delivered,7.0,2.0,10374.95263,Medium sales,10.0,2025.0
+ORD1163,2025-08-22,CUST141,58.0,Female,Islamabad,Electronics,Smart Watch,1,8807.29,0.9905,Cash On Delivery,Delivered,2.0,3.0,8723.620745000002,lowest sales,8.0,2025.0
+ORD1164,2025-11-21,CUST106,40.0,Other,Islamabad,Beauty,Hair Dryer,4,4261.71,0.9925,Wallet,Returned,5.0,1.0,16918.9887,Medium sales,11.0,2025.0
+ORD1165,2025-04-20,CUST141,19.0,Female,Multan,Fashion,T-Shirt,3,1463.22,0.9915,Cash On Delivery,Delivered,2.0,1.0,4352.34789,lowest sales,4.0,2025.0
+ORD1166,2025-11-11,CUST111,33.0,Male,Islamabad,Fashion,Handbag,1,4740.58,0.9915,Cash On Delivery,Delivered,5.0,2.0,4700.28507,lowest sales,11.0,2025.0
+ORD1167,2025-10-20,CUST154,19.0,Other,Faisalabad,Fashion,Sneakers,5,6608.01,0.9915,Cash On Delivery,Cancelled,1.0,1.0,32759.209575000004,Highest sales,10.0,2025.0
+ORD1168,2025-11-08,CUST158,54.0,Female,Faisalabad,Electronics,Headphones,4,4006.12,0.9905,Bank Transfer,Delivered,2.0,5.0,15872.247440000001,Medium sales,11.0,2025.0
+ORD1169,2025-06-20,CUST157,22.0,Male,Multan,Fashion,T-Shirt,2,1531.04,0.991,Wallet,Returned,2.0,5.0,3034.52128,lowest sales,6.0,2025.0
+ORD1170,2025-12-21,CUST158,36.0,Other,Islamabad,Beauty,Moisturizer,3,2127.11,0.9905,Wallet,Delivered,5.0,1.0,6320.707365,lowest sales,12.0,2025.0
+ORD1171,2025-10-19,CUST152,19.0,Male,Rawalpindi,Home,Mug Set,2,1237.72,0.9905,Card,Cancelled,4.0,3.0,2451.9233200000003,lowest sales,10.0,2025.0
+ORD1172,2025-12-07,CUST144,36.0,Other,Karachi,Fashion,Jeans,4,4507.75,0.992,Card,Delivered,9.0,3.0,17886.752,Medium sales,12.0,2025.0
+ORD1173,2025-05-15,CUST120,64.0,Male,Lahore,Fashion,Sneakers,2,7437.25,0.9915,Card,Delivered,1.0,2.0,14748.06675,Medium sales,5.0,2025.0
+ORD1174,2025-03-20,CUST147,42.75416666666667,Other,Faisalabad,Electronics,Smart Watch,4,8316.42,0.9925,Bank Transfer,Delivered,5.0,5.0,33016.1874,Highest sales,3.0,2025.0
+ORD1175,2025-12-29,CUST104,49.0,Other,Multan,Beauty,Hair Dryer,1,5032.54,0.9915,Card,Delivered,9.0,5.0,4989.7634100000005,lowest sales,12.0,2025.0
+ORD1176,2025-09-06,CUST155,45.0,Female,Lahore,Home,Storage Box,1,948.99,0.9925,Card,Cancelled,2.0,5.0,941.8725750000001,lowest sales,9.0,2025.0
+ORD1177,2025-07-27,CUST148,62.0,Female,Multan,Electronics,Headphones,2,3833.13,0.991,Wallet,Returned,4.0,5.0,7597.2636600000005,lowest sales,7.0,2025.0
+ORD1178,2025-10-10,CUST109,41.0,Female,Rawalpindi,Home,Bed Sheet,2,3792.58,0.991,Cash On Delivery,Returned,1.0,5.0,7516.8935599999995,lowest sales,10.0,2025.0
+ORD1179,2025-12-18,CUST153,45.0,Male,Lahore,Beauty,Hair Dryer,5,4916.72,0.9905,Cash On Delivery,Delivered,8.0,3.0,24350.055800000002,Highest sales,12.0,2025.0
+ORD1180,2025-08-10,CUST155,38.0,Other,Islamabad,Fashion,T-Shirt,3,1878.57,0.992,Cash On Delivery,Delivered,2.0,1.0,5590.62432,lowest sales,8.0,2025.0
+ORD1181,2025-09-15,CUST119,53.0,Other,Lahore,Beauty,Hair Dryer,2,4436.1,0.9925,Cash On Delivery,Returned,5.0,3.0,8805.658500000001,lowest sales,9.0,2025.0
+ORD1182,2025-09-01,CUST107,36.0,Other,Rawalpindi,Fashion,Sneakers,4,6508.22,0.9915,Cash On Delivery,Delivered,6.0,3.0,25811.600520000004,Highest sales,9.0,2025.0
+ORD1183,2025-07-29,CUST112,41.0,Male,Karachi,Beauty,Perfume,5,5197.24,0.9905,Cash On Delivery,Delivered,9.0,1.0,25739.3311,Highest sales,7.0,2025.0
+ORD1184,2025-01-30,CUST135,49.0,Other,Multan,Fashion,T-Shirt,5,1874.49,0.9905,Wallet,Cancelled,4.0,3.0,9283.411725000002,lowest sales,1.0,2025.0
+ORD1185,2025-05-15,CUST160,40.0,Other,Rawalpindi,Electronics,Headphones,2,4618.88,0.99,Cash On Delivery,Delivered,7.0,3.0,9145.3824,lowest sales,5.0,2025.0
+ORD1186,2025-12-08,CUST146,58.0,Other,Lahore,Fashion,Handbag,5,4583.91,0.9905,Card,Delivered,1.0,5.0,22701.814275,Highest sales,12.0,2025.0
+ORD1187,2025-11-15,CUST135,51.0,Male,Faisalabad,Beauty,Face Wash,4,1094.59,0.9915,Card,Returned,1.0,1.0,4341.14394,lowest sales,11.0,2025.0
+ORD1188,2025-04-15,CUST112,64.0,Female,Lahore,Beauty,Moisturizer,2,1916.23,0.9915,Bank Transfer,Returned,4.780082987551867,4.0,3799.88409,lowest sales,4.0,2025.0
+ORD1189,2025-05-13,CUST157,48.0,Female,Multan,Home,Storage Box,1,1240.7,0.9925,Wallet,Delivered,5.0,2.0,1231.3947500000002,lowest sales,5.0,2025.0
+ORD1190,2025-09-15,CUST146,41.0,Male,Islamabad,Home,Storage Box,5,1287.76,0.991,Wallet,Delivered,3.0,2.0,6380.8508,lowest sales,9.0,2025.0
+ORD1191,2025-07-27,CUST147,52.0,Male,Karachi,Electronics,Headphones,1,3939.99,0.99,Wallet,Returned,6.0,1.0,3900.5901,lowest sales,7.0,2025.0
+ORD1192,2025-12-23,CUST150,28.0,Male,Rawalpindi,Electronics,Headphones,1,4130.64,0.9905,Bank Transfer,Returned,8.0,5.0,4091.3989200000005,lowest sales,12.0,2025.0
+ORD1193,2025-12-07,CUST104,25.0,Female,Lahore,Electronics,Wireless Mouse,3,1621.24,0.99,Bank Transfer,Delivered,9.0,2.0,4815.0828,lowest sales,12.0,2025.0
+ORD1194,2025-10-20,CUST152,47.0,Male,Multan,Home,Lamp,4,2933.17,0.9915,Bank Transfer,Returned,2.0,2.0,11632.952220000001,Medium sales,10.0,2025.0
+ORD1195,2025-08-15,CUST157,58.0,Male,Karachi,Electronics,Wireless Mouse,3,1790.08,0.9905,Wallet,Delivered,5.0,3.0,5319.22272,lowest sales,8.0,2025.0
+ORD1196,2025-09-03,CUST110,38.0,Other,Karachi,Electronics,Smart Watch,2,9057.2,0.9905,Wallet,Cancelled,9.0,1.0,17942.3132,Medium sales,9.0,2025.0
+ORD1197,2025-08-03,CUST130,43.0,Male,Lahore,Home,Storage Box,4,973.95,0.9905,Bank Transfer,Returned,4.0,2.0,3858.7899,lowest sales,8.0,2025.0
+ORD1198,2025-06-03,CUST159,21.0,Other,Rawalpindi,Beauty,Face Wash,3,957.34,0.9925,Cash On Delivery,Delivered,7.0,4.0,2850.47985,lowest sales,6.0,2025.0
+ORD1199,2025-06-30,CUST154,31.0,Male,Faisalabad,Home,Bed Sheet,3,4220.04,0.9925,Cash On Delivery,Returned,8.0,4.0,12565.1691,Medium sales,6.0,2025.0
+ORD1200,2025-08-21,CUST112,59.0,Other,Rawalpindi,Home,Lamp,4,3172.15,0.991,Card,Delivered,4.0,4.0,12574.4026,Medium sales,8.0,2025.0
+ORD1201,2025-08-07,CUST126,48.0,Other,Islamabad,Beauty,Perfume,5,5639.93,0.9925,Bank Transfer,Delivered,7.0,3.0,27988.152625000002,Highest sales,8.0,2025.0
+ORD1202,2025-02-17,CUST124,27.0,Male,Rawalpindi,Fashion,Handbag,2,5808.36,0.991,Cash On Delivery,Cancelled,3.0,2.95,11512.16952,Medium sales,2.0,2025.0
+ORD1203,2025-10-20,CUST110,31.0,Female,Islamabad,Home,Mug Set,3,1631.69,0.99,Card,Delivered,5.0,1.0,4846.119299999999,lowest sales,10.0,2025.0
+ORD1204,2025-03-05,CUST146,35.0,Other,Islamabad,Beauty,Perfume,4,6285.41,0.9925,Wallet,Delivered,4.0,2.0,24953.0777,Highest sales,3.0,2025.0
+ORD1205,2025-10-30,CUST143,25.0,Female,Islamabad,Electronics,Headphones,2,4642.11,0.99,Card,Delivered,8.0,3.0,9191.377799999998,lowest sales,10.0,2025.0
+ORD1206,2025-10-27,CUST117,29.0,Male,Islamabad,Home,Bed Sheet,5,4191.26,0.991,Cash On Delivery,Delivered,3.0,3.0,20767.693300000003,Highest sales,10.0,2025.0
+ORD1207,2025-03-05,CUST119,26.0,Female,Islamabad,Fashion,Sneakers,4,7906.23,0.9905,Cash On Delivery,Delivered,4.0,4.0,31324.48326,Highest sales,3.0,2025.0
+ORD1208,2025-10-06,CUST104,62.0,Male,Islamabad,Fashion,Jeans,2,3618.73,0.9915,Bank Transfer,Cancelled,1.0,5.0,7175.94159,lowest sales,10.0,2025.0
+ORD1209,2025-10-31,CUST155,42.0,Other,Islamabad,Home,Storage Box,3,1257.99,0.9915,Card,Cancelled,1.0,4.0,3741.8912550000005,lowest sales,10.0,2025.0
+ORD1210,2025-05-29,CUST128,45.0,Other,Rawalpindi,Electronics,Smart Watch,3,8611.55,0.991,Bank Transfer,Returned,9.0,1.0,25602.13815,Highest sales,5.0,2025.0
+ORD1211,2025-10-09,CUST160,50.0,Other,Lahore,Home,Bed Sheet,1,4745.1,0.992,Wallet,Delivered,3.0,1.0,4707.1392000000005,lowest sales,10.0,2025.0
+ORD1212,2025-12-09,CUST126,34.0,Other,Rawalpindi,Fashion,Handbag,2,5565.42,0.9915,Bank Transfer,Delivered,2.0,1.0,11036.22786,Medium sales,12.0,2025.0
+ORD1213,2025-10-07,CUST125,20.0,Other,Lahore,Electronics,Wireless Mouse,4,2093.88,0.991,Bank Transfer,Cancelled,2.0,4.0,8300.14032,lowest sales,10.0,2025.0
+ORD1214,2025-11-30,CUST147,24.0,Female,Faisalabad,Electronics,Wireless Mouse,5,1687.24,0.9925,Wallet,Returned,4.0,2.0,8372.928500000002,lowest sales,11.0,2025.0
+ORD1215,2025-01-02,CUST126,65.0,Male,Faisalabad,Beauty,Moisturizer,2,1968.37,0.9925,Card,Cancelled,7.0,4.0,3907.21445,lowest sales,1.0,2025.0
+ORD1216,2025-03-19,CUST141,18.0,Male,Rawalpindi,Beauty,Perfume,2,6528.43,0.9925,Card,Returned,8.0,1.0,12958.933550000002,Medium sales,3.0,2025.0
+ORD1217,2025-10-08,CUST106,24.0,Male,Islamabad,Electronics,Wireless Mouse,5,2011.1,0.9915,Bank Transfer,Delivered,4.0,2.0,9970.028250000001,lowest sales,10.0,2025.0
+ORD1218,2025-06-24,CUST145,59.0,Male,Rawalpindi,Electronics,Wireless Mouse,1,1773.57,0.991,Bank Transfer,Cancelled,2.0,5.0,1757.6078699999998,lowest sales,6.0,2025.0
+ORD1219,2025-01-27,CUST115,65.0,Other,Lahore,Electronics,Headphones,4,5196.17,0.991,Wallet,Returned,1.0,3.0,20597.61788,Highest sales,1.0,2025.0
+ORD1220,2025-06-19,CUST115,31.0,Female,Faisalabad,Fashion,T-Shirt,2,1457.88,0.991,Cash On Delivery,Returned,5.0,5.0,2889.51816,lowest sales,6.0,2025.0
+ORD1221,2025-04-11,CUST109,19.0,Other,Rawalpindi,Home,Mug Set,4,1307.68,0.9905,Card,Returned,3.0,3.0,5181.028160000001,lowest sales,4.0,2025.0
+ORD1222,2025-03-01,CUST148,48.0,Male,Faisalabad,Beauty,Perfume,2,4997.21,0.99,Cash On Delivery,Delivered,4.0,5.0,9894.4758,lowest sales,3.0,2025.0
+ORD1223,2025-07-10,CUST104,59.0,Other,Rawalpindi,Home,Storage Box,2,1017.64,0.9925,Card,Delivered,6.0,3.0,2020.0154,lowest sales,7.0,2025.0
+ORD1224,2025-12-09,CUST107,52.0,Other,Islamabad,Beauty,Perfume,1,6424.52,0.99,Cash On Delivery,Returned,2.0,3.0,6360.2748,lowest sales,12.0,2025.0
+ORD1225,2025-08-15,CUST118,38.0,Female,Multan,Beauty,Perfume,1,6364.26,0.992,Cash On Delivery,Delivered,5.0,4.0,6313.34592,lowest sales,8.0,2025.0
+ORD1226,2025-10-15,CUST158,61.0,Other,Karachi,Home,Lamp,3,3137.23,0.992,Wallet,Cancelled,3.0,4.0,9336.396480000001,lowest sales,10.0,2025.0
+ORD1227,2025-06-15,CUST158,18.0,Other,Faisalabad,Fashion,Handbag,4,5895.86,0.9905,Wallet,Delivered,9.0,2.0,23359.39732,Highest sales,6.0,2025.0
+ORD1228,2025-12-27,CUST114,22.0,Male,Islamabad,Fashion,Sneakers,4,7246.06,0.99,Bank Transfer,Returned,1.0,2.0,28694.3976,Highest sales,12.0,2025.0
+ORD1229,2025-06-25,CUST154,55.0,Female,Karachi,Home,Storage Box,4,1290.73,0.991,Wallet,Delivered,4.0,2.0,5116.45372,lowest sales,6.0,2025.0
+ORD1230,2025-01-09,CUST128,28.0,Other,Faisalabad,Home,Mug Set,4,1573.27,0.9925,Card,Delivered,6.0,3.0,6245.8819,lowest sales,1.0,2025.0
+ORD1231,2025-10-01,CUST102,58.0,Male,Islamabad,Fashion,T-Shirt,3,1816.77,0.991,Wallet,Returned,1.0,2.0,5401.25721,lowest sales,10.0,2025.0
+ORD1232,2025-09-30,CUST145,60.0,Female,Karachi,Home,Lamp,2,3635.14,0.9905,Bank Transfer,Delivered,4.0,4.0,7201.21234,lowest sales,9.0,2025.0
+ORD1233,2025-05-05,CUST158,39.0,Other,Lahore,Beauty,Face Wash,4,816.02,0.9905,Bank Transfer,Delivered,7.0,5.0,3233.07124,lowest sales,5.0,2025.0
+ORD1234,2025-08-22,CUST119,27.0,Female,Multan,Home,Bed Sheet,3,4193.05,0.99,Wallet,Returned,1.0,2.0,12453.358500000002,Medium sales,8.0,2025.0
+ORD1235,2025-03-03,CUST155,50.0,Other,Faisalabad,Beauty,Perfume,1,6791.07,0.99,Card,Returned,2.0,2.0,6723.159299999999,lowest sales,3.0,2025.0
+ORD1236,2025-01-27,CUST104,65.0,Female,Lahore,Electronics,Wireless Mouse,1,1601.35,0.991,Cash On Delivery,Delivered,5.0,5.0,1586.9378499999998,lowest sales,1.0,2025.0
+ORD1237,2025-05-30,CUST153,32.0,Male,Islamabad,Home,Lamp,1,3386.24,0.992,Bank Transfer,Returned,7.0,3.0,3359.15008,lowest sales,5.0,2025.0
+ORD1238,2025-03-03,CUST126,56.0,Other,Karachi,Fashion,Handbag,2,5322.92,0.99,Card,Delivered,7.0,2.0,10539.3816,Medium sales,3.0,2025.0
+ORD1239,2025-08-24,CUST152,60.0,Female,Multan,Beauty,Hair Dryer,4,5059.06,0.9905,Wallet,Delivered,3.0,4.0,20043.995720000003,Highest sales,8.0,2025.0
+ORD1240,2025-04-18,CUST160,45.0,Female,Karachi,Electronics,Headphones,4,5176.05,0.99,Card,Delivered,3.0,4.0,20497.158,Highest sales,4.0,2025.0
+DUP001,2025-11-09,CUST102,54.0,Male,Faisalabad,Fashion,Jeans,3,3542.51,0.991,Bank Transfer,Delivered,3.0,4.0,10531.882230000001,Medium sales,11.0,2025.0
+DUP002,2025-01-12,CUST142,44.0,Female,Lahore,Beauty,Perfume,1,6055.93,0.99,Card,Cancelled,8.0,3.0,5995.3707,lowest sales,1.0,2025.0
+DUP003,2025-01-19,CUST127,46.0,Female,Karachi,Home,Bed Sheet,4,3948.64,0.992,Card,Cancelled,9.0,5.0,15668.20352,Medium sales,1.0,2025.0
+DUP004,2025-05-13,CUST157,48.0,Female,Multan,Home,Storage Box,1,1240.7,0.9925,Wallet,Delivered,5.0,2.0,1231.3947500000002,lowest sales,5.0,2025.0
